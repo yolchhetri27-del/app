@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  @apply bg-cream text-espresso font-body antialiased;
+  overscroll-behavior-y: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.card-surface {
+  @apply bg-white/85 backdrop-blur-sm rounded-3xl border border-espresso/10 shadow-card;
+}
+
+@keyframes scanline {
+  0% { top: 8%; opacity: 0.9; }
+  50% { opacity: 1; }
+  100% { top: 88%; opacity: 0.9; }
+}
+.animate-scanline {
+  animation: scanline 1.6s ease-in-out infinite alternate;
+}
